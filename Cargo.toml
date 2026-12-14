@@ -1,0 +1,13 @@
+[package]
+name = "ara495-diagramador"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 495 Diagramador — diagramas a partir de texto (DSL própria) gerando SVG local"
+license = "MIT"
+
+[[bin]]
+name = "ara495"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
