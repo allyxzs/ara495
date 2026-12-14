@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="ARA 495 Diagramador">
+  <rect x="4" y="4" width="112" height="112" rx="10" fill="#22392c"/>
+  <rect x="4" y="4" width="112" height="18" fill="#c9ae72"/>
+  <path d="M14 22v-8M24 22v-5M34 22v-8M44 22v-5M54 22v-8M64 22v-5M74 22v-8M84 22v-5M94 22v-8M104 22v-5" stroke="#6e5426" stroke-width="1.6"/>
+  <rect x="22" y="32" width="76" height="76" fill="#f6f1de"/>
+  <path d="M32 32v76M42 32v76M52 32v76M62 32v76M72 32v76M82 32v76M92 32v76M22 42h76M22 52h76M22 62h76M22 72h76M22 82h76M22 92h76M22 102h76" stroke="#b9c8b4" stroke-width="0.8"/>
+  <rect x="42" y="40" width="36" height="14" rx="7" fill="#dce8d8" stroke="#33523f" stroke-width="2"/>
+  <path d="M60 54v8" stroke="#33523f" stroke-width="2"/>
+  <polygon points="60,62 80,74 60,86 40,74" fill="#f3e9c8" stroke="#7a5c1e" stroke-width="2"/>
+  <path d="M60 86v8" stroke="#33523f" stroke-width="2"/>
+  <polygon points="55,90 65,90 60,97" fill="#33523f"/>
+  <rect x="44" y="97" width="32" height="8" fill="#fdfaf0" stroke="#33523f" stroke-width="1.6"/>
+</svg>
